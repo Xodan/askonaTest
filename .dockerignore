@@ -1,0 +1,6 @@
+.git
+.gitignore
+.gitattributes
+.env
+*.log
+README.md
